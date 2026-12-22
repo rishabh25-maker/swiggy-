@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#102a43" />
+  <meta name="description" content="Campus Meal Pass — simple, reliable everyday meals for college students." />
+  <title>Campus Meal Pass · Toing concept</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand-lockup">
+        <div class="brand-mark">s<span>•</span></div>
+        <div>
+          <div class="brand-name">Campus Meal Pass</div>
+          <div class="brand-sub">a Toing concept</div>
+        </div>
+      </div>
+      <div class="campus-select">
+        <span class="eyebrow">YOUR CAMPUS</span>
+        <strong>IET DAVV · Indore</strong>
+        <span class="campus-status"><i></i> Demo campus</span>
+      </div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-link active" data-tab="overview"><span class="nav-icon">⌂</span> Overview</button>
+        <button class="nav-link" data-tab="plans"><span class="nav-icon">▤</span> My meal pass</button>
+        <button class="nav-link" data-tab="menu"><span class="nav-icon">☷</span> Pick a meal</button>
+        <button class="nav-link" data-tab="deliveries"><span class="nav-icon">◷</span> Deliveries</button>
+        <button class="nav-link" data-tab="feedback"><span class="nav-icon">☆</span> Feedback</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card">
+          <div class="help-icon">✦</div>
+          <strong>Meals, minus the daily hassle.</strong>
+          <p>Choose ahead. Skip when you need. Collect together.</p>
+        </div>
+        <button class="profile-button" id="profileButton">
+          <div class="avatar">S</div>
+          <div class="profile-copy"><strong id="profileName">Student demo</strong><span id="profileStatus">Not verified yet</span></div>
+          <span class="profile-more">•••</span>
+        </button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="mobile-brand"><div class="brand-mark">s<span>•</span></div><strong>Campus Meal Pass</strong></div>
+        <div class="breadcrumb"><span>Student space</span><b>/</b><strong id="pageLabel">Overview</strong></div>
+        <div class="top-actions">
+          <span class="demo-pill"><i></i> Prototype · demo data</span>
+          <button class="icon-button" id="notifyButton" aria-label="Notifications">♧<span class="notification-dot"></span></button>
+          <button class="avatar top-avatar" id="topProfile">S</button>
+        </div>
+      </header>
+
+      <section class="content-wrap">
+        <div class="view active" id="view-overview">
+          <div class="hero-row">
+            <div>
+              <div class="eyebrow orange">YOUR DAILY MEAL, SORTED</div>
+              <h1>Good food.<br><em>No daily planning.</em></h1>
+              <p class="hero-copy">A dependable lunch or dinner routine, built around your campus schedule.</p>
+              <div class="hero-actions">
+                <button class="btn btn-primary" data-go="menu">Choose my next meal <span>→</span></button>
+                <button class="btn btn-quiet" data-go="plans">Explore meal passes</button>
+              </div>
+            </div>
+            <div class="hero-visual" aria-label="Illustration of a balanced Indian thali">
+              <div class="visual-glow"></div>
+              <div class="meal-plate"><div class="plate-rice"></div><div class="plate-dal"></div><div class="plate-sabzi"></div><div class="plate-roti"></div><div class="plate-salad"></div></div>
+              <div class="visual-note note-top"><span>✓</span> Freshly prepared</div>
+              <div class="visual-note note-bottom"><span>⌁</span> One campus drop</div>
+              <div class="visual-spark">✳</div>
+            </div>
+          </div>
+
+          <div class="metric-strip">
+            <div class="metric"><span class="metric-label">YOUR MEAL CREDITS</span><strong id="creditCount">0</strong><span class="metric-foot">Ready to use</span></div>
+            <div class="metric"><span class="metric-label">PRICE PER MEAL</span><strong>₹80</strong><span class="metric-foot">No surprise add-ons in this concept</span></div>
+            <div class="metric"><span class="metric-label">CAMPUS HAND-OFF</span><strong>12:45 <small>PM</small></strong><span class="metric-foot">Lunch · Gate 1 collection point</span></div>
+            <div class="metric metric-accent"><span class="metric-label">YOUR NEXT STEP</span><strong id="nextStepMetric">Get started</strong><span class="metric-foot" id="nextStepFoot">Activate a meal pass to book</span></div>
+          </div>
+
+          <div class="section-heading">
+            <div><div class="eyebrow">MADE FOR CAMPUS LIFE</div><h2>Your routine, your way</h2></div>
+            <span class="subtle-link">How it works <b>→</b></span>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card"><div class="feature-icon icon-peach">↗</div><div><h3>Choose ahead</h3><p>Pick tomorrow's lunch or dinner from a small, dependable menu.</p></div><span class="feature-number">01</span></article>
+            <article class="feature-card"><div class="feature-icon icon-blue">◷</div><div><h3>Skip without stress</h3><p>Skip before the cut-off and your meal credit comes back.</p></div><span class="feature-number">02</span></article>
+            <article class="feature-card"><div class="feature-icon icon-green">⌖</div><div><h3>Collect together</h3><p>One planned campus hand-off helps keep delivery affordable.</p></div><span class="feature-number">03</span></article>
+          </div>
+
+          <div class="split-row">
+            <div class="panel next-meal-panel">
+              <div class="panel-head"><div><div class="eyebrow">UP NEXT</div><h3>Your upcoming meals</h3></div><button class="text-button" data-go="deliveries">See all →</button></div>
+              <div id="upcomingMeals" class="empty-state compact"><div class="empty-illustration">🥣</div><strong>Your meal calendar is clear.</strong><p>Activate a pass and choose your first meal.</p><button class="btn btn-outline btn-small" data-go="plans">View meal passes</button></div>
+            </div>
+            <div class="panel pass-promo">
+              <div class="promo-kicker">A GOOD PLACE TO START</div><div class="promo-big">5 meals.<br><em>₹400.</em></div><p>Try a week of predictable meals before committing to a bigger pass.</p><button class="btn btn-light" data-buy="starter">Get the 5-meal pass <span>→</span></button><div class="promo-doodle">✳</div>
+            </div>
+          </div>
+          <div class="disclaimer-line">Concept prototype only. Campus, kitchens, menus, prices and fulfilment statuses shown here are illustrative.</div>
+        </div>
+
+        <div class="view" id="view-plans">
+          <div class="page-intro"><div class="eyebrow orange">MEAL PASS</div><h1>Eat well on <em>your terms.</em></h1><p>Start small. Use credits when you need them. Pause your routine when campus life gets busy.</p></div>
+          <div class="current-pass panel" id="currentPassPanel"></div>
+          <div class="plan-grid">
+            <article class="plan-card">
+              <div class="plan-tag">TRY IT OUT</div><h2>Starter pass</h2><p class="plan-desc">A low-commitment way to test your routine.</p><div class="plan-price">₹400 <span>/ 5 meals</span></div><div class="per-meal">₹80 per meal</div><ul><li>5 meal credits</li><li>Choose lunch or dinner</li><li>Skip before kitchen cut-off</li><li>Valid for 7 days</li></ul><button class="btn btn-outline full" data-buy="starter">Choose starter pass</button></article>
+            <article class="plan-card popular"><div class="popular-ribbon">MOST FLEXIBLE</div><div class="plan-tag">BUILD A ROUTINE</div><h2>Monthly pass</h2><p class="plan-desc">For students who want fewer food decisions.</p><div class="plan-price">₹1,600 <span>/ 20 meals</span></div><div class="per-meal">₹80 per meal</div><ul><li>20 meal credits</li><li>Choose lunch or dinner</li><li>Skip before kitchen cut-off</li><li>Valid for 30 days</li></ul><button class="btn btn-primary full" data-buy="monthly">Choose monthly pass</button></article>
+          </div>
+          <div class="policy-note"><span>ⓘ</span><div><strong>Simple credit policy</strong><p>Skip before the published kitchen cut-off to restore a credit. After the cut-off, the kitchen may already have started preparing your meal. A service failure is always eligible for a credit review.</p></div></div>
+          <div class="disclaimer-line">Demo checkout does not collect money. Plan activation only changes local prototype data.</div>
+        </div>
+
+        <div class="view" id="view-menu">
+          <div class="page-intro compact-intro"><div class="eyebrow orange">TODAY'S CAMPUS MENU</div><h1>Pick what <em>sounds good.</em></h1><p>Simple, filling meals from demo partner kitchens. Menu and kitchen names are illustrative.</p></div>
+          <div class="booking-layout">
+            <div class="menu-main">
+              <div class="booking-toolbar panel"><div><span class="field-label">MEAL DATE</span><input type="date" id="mealDate" /></div><div><span class="field-label">MEAL SLOT</span><div class="slot-switch"><button class="slot-button active" data-slot="lunch">Lunch <small>12:45 PM</small></button><button class="slot-button" data-slot="dinner">Dinner <small>7:45 PM</small></button></div></div></div>
+              <div class="menu-list" id="menuList"></div>
+            </div>
+            <aside class="booking-aside">
+              <div class="panel booking-summary"><div class="eyebrow">YOUR BOOKING</div><h3>One less thing to think about.</h3><div class="summary-line"><span>Available credits</span><strong id="menuCredits">0</strong></div><div class="summary-line"><span>Meal price</span><strong>₹80</strong></div><div class="summary-line"><span>Collection</span><strong id="collectionSummary">Gate 1 · 12:45 PM</strong></div><div class="summary-tip"><span>✦</span> Book ahead to help the kitchen prepare the right number of meals and keep campus delivery efficient.</div><button class="btn btn-primary full" id="confirmBooking">Confirm meal booking</button><button class="text-button full-text" data-go="plans">Need credits? View passes →</button></div>
+              <div class="panel kitchen-mini"><div class="eyebrow">KITCHEN CHECKS</div><strong>Trust is part of the pass.</strong><p>Proposed checks include food-safety credentials, hygiene audits, packaging standards and student feedback.</p><span class="check-chip">✓ Partner verification concept</span></div>
+            </aside>
+          </div>
+        </div>
+
+        <div class="view" id="view-deliveries">
+          <div class="page-intro compact-intro"><div class="eyebrow orange">CAMPUS HAND-OFF</div><h1>Your meals, <em>in motion.</em></h1><p>One planned arrival window at a shared campus collection point.</p></div>
+          <div id="deliveryList" class="delivery-list"></div>
+          <div class="ops-hint"><div class="ops-icon">⌖</div><div><strong>Why a shared hand-off?</strong><p>When enough students book the same slot, one coordinated drop can reduce the last-mile cost per meal. This is an operating hypothesis to validate in the pilot.</p></div></div>
+        </div>
+
+        <div class="view" id="view-feedback">
+          <div class="page-intro compact-intro"><div class="eyebrow orange">YOUR VOICE COUNTS</div><h1>Better meals start <em>with feedback.</em></h1><p>Rate the food, portion, packaging and hand-off. Ratings shape kitchen quality reviews.</p></div>
+          <div class="feedback-layout"><div class="panel feedback-form"><div class="eyebrow">RATE YOUR EXPERIENCE</div><h3>How was your last meal?</h3><p class="muted">Your feedback is linked to the demo meal, not a real vendor account.</p><div class="star-picker" id="starPicker"><button data-star="1">★</button><button data-star="2">★</button><button data-star="3">★</button><button data-star="4">★</button><button data-star="5" class="selected">★</button></div><label class="field-label" for="feedbackText">WHAT SHOULD WE KNOW?</label><textarea id="feedbackText" rows="4" placeholder="Portion was good, but I'd like more sabzi..."></textarea><button class="btn btn-primary full" id="submitFeedback">Submit feedback</button></div><div class="panel feedback-promise"><div class="promise-mark">✳</div><div class="eyebrow">OUR PROMISE</div><h2>Consistency<br>is the product.</h2><p>Student ratings can influence partner visibility, quality reviews and temporary pauses when a kitchen falls below standards.</p><div class="promise-line"><span>Food quality</span><b>—</b></div><div class="promise-line"><span>Portion consistency</span><b>—</b></div><div class="promise-line"><span>On-time hand-off</span><b>—</b></div></div></div>
+          <div class="panel feedback-history"><div class="panel-head"><h3>Your feedback history</h3><span class="muted small" id="feedbackCount">0 entries</span></div><div id="feedbackHistory" class="empty-copy">No feedback yet. Your first rating will appear here.</div></div>
+        </div>
+
+        <div class="view" id="view-ops">
+          <div class="page-intro compact-intro"><div class="eyebrow orange">PILOT OPERATIONS</div><h1>Campus batch <em>control room.</em></h1><p>Illustrative view for a campus operations lead. Live dispatch data is not connected.</p></div>
+          <div class="ops-metrics" id="opsMetrics"></div>
+          <div class="panel ops-table-panel"><div class="panel-head"><div><div class="eyebrow">TODAY'S DEMAND</div><h3>Meal slots & kitchen prep</h3></div><span class="live-label"><i></i> Local demo state</span></div><div id="opsTable"></div></div>
+          <div class="panel ops-economics"><div><div class="eyebrow">UNIT ECONOMICS HYPOTHESIS</div><h3>₹10 contribution per completed meal</h3><p>₹80 student price − ₹62 kitchen − ₹6 shared delivery − ₹2 payment/variable ops = ₹10. All values are assumptions until quotes and actual dispatch data are collected.</p></div><div class="economics-bars"><div><span>Kitchen</span><b>₹62</b><i style="width:77.5%"></i></div><div><span>Delivery</span><b>₹6</b><i style="width:7.5%"></i></div><div><span>Payment + ops</span><b>₹2</b><i style="width:2.5%"></i></div><div class="contribution"><span>Contribution</span><b>₹10</b><i style="width:12.5%"></i></div></div></div>
+        </div>
+
+        <footer class="app-footer"><span>Campus Meal Pass · Hackathon prototype</span><button id="opsToggle" class="footer-link">Open pilot operations view ↗</button><button id="resetDemo" class="footer-link">Reset demo data</button></footer>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="verifyModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="verifyTitle"><button class="modal-close" data-close-modal>×</button><div class="modal-mark">✓</div><div class="eyebrow orange">STUDENT ACCESS</div><h2 id="verifyTitle">Verify your campus status.</h2><p>For this prototype, verification is simulated. A production flow would validate a college email or approved student ID provider.</p><form id="verifyForm"><label class="field-label" for="studentName">YOUR NAME</label><input id="studentName" required placeholder="e.g. Aditi Sharma" /><label class="field-label" for="studentEmail">COLLEGE EMAIL</label><input id="studentEmail" type="email" required placeholder="name@college.edu" /><label class="field-label" for="studentIdLast4">STUDENT ID · LAST 4 CHARACTERS ONLY</label><input id="studentIdLast4" required maxlength="4" minlength="2" placeholder="e.g. 2048" /><div class="privacy-small">Do not enter a full student ID or any sensitive identifier in this demo.</div><button class="btn btn-primary full" type="submit">Verify for demo <span>→</span></button></form></div>
+  </div>
+  <div class="modal-backdrop" id="confirmModal" hidden>
+    <div class="modal confirm-modal" role="dialog" aria-modal="true" aria-labelledby="confirmTitle"><button class="modal-close" data-close-modal>×</button><div class="modal-mark">₹</div><div class="eyebrow orange">DEMO CHECKOUT</div><h2 id="confirmTitle">Activate your meal pass?</h2><p id="confirmCopy">No money will be collected. This only adds demo credits to your account.</p><div class="checkout-total"><span id="confirmPlanName">Starter pass · 5 meals</span><strong id="confirmPrice">₹400</strong></div><button class="btn btn-primary full" id="completePurchase">Activate demo pass</button><button class="text-button full-text" data-close-modal>Not right now</button></div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
